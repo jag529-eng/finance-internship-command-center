@@ -1,15 +1,15 @@
 {
   "point72": {
-    "last_check": "2027-01-01T12:43:06.899861Z",
-    "last_success": "2027-01-01T12:43:06.899861Z",
+    "last_check": "2027-01-01T20:50:07.769747Z",
+    "last_success": "2027-01-01T20:50:07.769747Z",
     "ok": true,
     "error": "",
     "jobs_detected": 90,
     "source_url": "https://boards-api.greenhouse.io/v1/boards/point72/jobs?content=true"
   },
   "hcvt": {
-    "last_check": "2027-01-01T12:43:06.899861Z",
-    "last_success": "2027-01-01T12:43:06.899861Z",
+    "last_check": "2027-01-01T20:50:07.769747Z",
+    "last_success": "2027-01-01T20:50:07.769747Z",
     "ok": true,
     "error": "",
     "jobs_detected": 20,
