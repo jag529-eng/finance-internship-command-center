@@ -1,5 +1,5 @@
 {
-  "last_cycle": "2027-01-02T09:02:36.092129Z",
+  "last_cycle": "2027-01-02T16:13:00.805644Z",
   "total_employers": 31,
   "actively_monitored": 2,
   "healthy": 2,
@@ -11,8 +11,8 @@
     {
       "company": "Point72",
       "ats": "Greenhouse",
-      "last_check": "2027-01-02T09:02:36.092129Z",
-      "last_success": "2027-01-02T09:02:36.092129Z",
+      "last_check": "2027-01-02T16:13:00.805644Z",
+      "last_success": "2027-01-02T16:13:00.805644Z",
       "ok": true,
       "error": "",
       "jobs_detected": 90,
@@ -21,8 +21,8 @@
     {
       "company": "HCVT",
       "ats": "Lever",
-      "last_check": "2027-01-02T09:02:36.092129Z",
-      "last_success": "2027-01-02T09:02:36.092129Z",
+      "last_check": "2027-01-02T16:13:00.805644Z",
+      "last_success": "2027-01-02T16:13:00.805644Z",
       "ok": true,
       "error": "",
       "jobs_detected": 20,
